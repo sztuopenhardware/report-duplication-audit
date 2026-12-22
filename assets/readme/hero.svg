@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="420" viewBox="0 0 1200 420"
+     role="img" aria-labelledby="title desc">
+  <title id="title">report-duplication-audit</title>
+  <desc id="desc">课程与工程项目 Markdown 报告图文重复性判定 Agent Skill：70% 严格 13-gram 字面并集与 30% 多模态联系表强制看图复核并集。</desc>
+
+  <!-- Full opaque archival paper background (safe on GitHub light & dark) -->
+  <rect x="1" y="1" width="1198" height="418" rx="20" fill="#FAF8F4" stroke="#D6CFC2" stroke-width="2"/>
+
+  <!-- Subtle archival registration corner crop marks (recurring project motif) -->
+  <g stroke="#B8B0A0" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M22 40 L22 22 L40 22"/>
+    <path d="M1160 22 L1178 22 L1178 40"/>
+    <path d="M22 380 L22 398 L40 398"/>
+    <path d="M1160 398 L1178 398 L1178 380"/>
+  </g>
+
+  <!-- Subtle top dossier index rule -->
+  <line x1="56" y1="54" x2="1144" y2="54" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="56" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#C83E2B" letter-spacing="1.2">AGENT SKILL  ·  MARKDOWN + IMAGES</text>
+  <text x="1144" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#6B7280">SPEC 70 / 30  ·  MIT</text>
+
+  <!-- LEFT: Identity Block -->
+  <g id="identity" transform="translate(56, 86)">
+    <!-- Repository title -->
+    <text x="0" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" fill="#111827" letter-spacing="-0.8">report-duplication-audit</text>
+
+    <!-- Subtitle (2 explicit lines) -->
+    <text x="0" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="600" fill="#1F2937">课程与工程报告图文重复性判定引擎</text>
+    <text x="0" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" fill="#4B5563">严格字面 13-gram × 多模态联系表强制看图复核</text>
+
+    <!-- Weighted Formula Strip -->
+    <g transform="translate(0, 158)">
+      <rect x="0" y="0" width="564" height="72" rx="12" fill="#FFFFFF" stroke="#DED8CC" stroke-width="1.5"/>
+      <!-- 70% segment -->
+      <rect x="12" y="12" width="240" height="48" rx="8" fill="#FDF2F0" stroke="#F2C6BF" stroke-width="1"/>
+      <text x="28" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#C83E2B">70%</text>
+      <text x="84" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#7F1D1D">字面并集 (≥13字)</text>
+
+      <!-- Plus -->
+      <text x="267" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#6B7280">+</text>
+
+      <!-- 30% segment -->
+      <rect x="282" y="12" width="270" height="48" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+      <text x="298" y="43" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#1D4ED8">30%</text>
+      <text x="354" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#1E3A8A">图片并集 (MD5∪复核)</text>
+    </g>
+
+    <!-- Compatibility pills (aligned flush to width 564) -->
+    <g transform="translate(0, 256)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">
+      <rect x="0" y="0" width="114" height="34" rx="6" fill="#F3EFE6" stroke="#D6CFC2" stroke-width="1"/>
+      <text x="57" y="22" text-anchor="middle" fill="#374151">Antigravity</text>
+
+      <rect x="122" y="0" width="118" height="34" rx="6" fill="#F3EFE6" stroke="#D6CFC2" stroke-width="1"/>
+      <text x="181" y="22" text-anchor="middle" fill="#374151">Claude Code</text>
+
+      <rect x="248" y="0" width="74" height="34" rx="6" fill="#F3EFE6" stroke="#D6CFC2" stroke-width="1"/>
+      <text x="285" y="22" text-anchor="middle" fill="#374151">Codex</text>
+
+      <rect x="330" y="0" width="78" height="34" rx="6" fill="#F3EFE6" stroke="#D6CFC2" stroke-width="1"/>
+      <text x="369" y="22" text-anchor="middle" fill="#374151">Cursor</text>
+
+      <rect x="416" y="0" width="148" height="34" rx="6" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="1"/>
+      <text x="490" y="22" text-anchor="middle" fill="#4B5563">Pillow + NumPy</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: Forensic Audit Specimen Card -->
+  <g id="specimen-card" transform="translate(652, 74)">
+    <!-- Soft flat offset sheet backing -->
+    <rect x="8" y="8" width="492" height="312" rx="14" fill="#ECE6DA"/>
+    <!-- Main card -->
+    <rect x="0" y="0" width="492" height="312" rx="14" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="1.5"/>
+
+    <!-- Card Header -->
+    <rect x="0" y="0" width="492" height="44" rx="14" fill="#F5F2EB"/>
+    <rect x="0" y="28" width="492" height="16" fill="#F5F2EB"/>
+    <line x1="0" y1="44" x2="492" y2="44" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#374151">FORENSIC AUDIT SPECIMEN</text>
+    <rect x="382" y="9" width="94" height="26" rx="5" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+    <text x="429" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#15803D">4/4 PASS</text>
+
+    <!-- Specimen A: Text 13-gram Union -->
+    <g transform="translate(20, 60)">
+      <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#C83E2B">TEXT · 13-GRAM UNION</text>
+      <text x="452" y="16" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6B7280">去重并集掩码</text>
+
+      <!-- Mock highlighted line -->
+      <rect x="0" y="26" width="452" height="38" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+      <rect x="56" y="32" width="268" height="26" rx="4" fill="#FDE8E4"/>
+      <text x="14" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6B7280">系统</text>
+      <text x="64" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#991B1B">采用双闭环比例积分速度控制器</text>
+      <text x="334" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#6B7280">实现平稳…</text>
+    </g>
+
+    <line x1="20" y1="138" x2="472" y2="138" stroke="#EAE4D9" stroke-width="1"/>
+
+    <!-- Specimen B: Image Contact Sheet Gate -->
+    <g transform="translate(20, 152)">
+      <text x="0" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#1D4ED8">IMAGE · CONTACT SHEET GATE</text>
+      <text x="452" y="16" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6B7280">强制看图裁决</text>
+
+      <!-- Slot 1: Confirmed PNG <-> JPG schematic pair -->
+      <g transform="translate(0, 28)">
+        <rect x="0" y="0" width="218" height="114" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1.2"/>
+        <text x="10" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#1F2937">T2 · PNG ↔ JPG</text>
+        <!-- Two matching schematic thumbs -->
+        <g transform="translate(10, 30)">
+          <rect x="0" y="0" width="94" height="52" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+          <path d="M12 26 H30 L34 18 L40 34 L46 18 L52 34 L56 26 H82" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="30" cy="26" r="2.5" fill="#1D4ED8"/>
+          <circle cx="62" cy="26" r="2.5" fill="#1D4ED8"/>
+          <line x1="62" y1="26" x2="62" y2="42" stroke="#1D4ED8" stroke-width="1.8"/>
+          <line x1="54" y1="42" x2="70" y2="42" stroke="#1D4ED8" stroke-width="1.8"/>
+
+          <rect x="104" y="0" width="94" height="52" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+          <path d="M116 26 H134 L138 18 L144 34 L150 18 L156 34 L160 26 H186" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="134" cy="26" r="2.5" fill="#1D4ED8"/>
+          <circle cx="166" cy="26" r="2.5" fill="#1D4ED8"/>
+          <line x1="166" y1="26" x2="166" y2="42" stroke="#1D4ED8" stroke-width="1.8"/>
+          <line x1="158" y1="42" x2="174" y2="42" stroke="#1D4ED8" stroke-width="1.8"/>
+        </g>
+        <!-- Stamp -->
+        <rect x="10" y="88" width="118" height="20" rx="4" fill="#FDF2F0" stroke="#C83E2B" stroke-width="1.2"/>
+        <text x="69" y="103" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#C83E2B">CONFIRMED</text>
+        <text x="208" y="103" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6B7280">dHash=0</text>
+      </g>
+
+      <!-- Slot 2: Rejected oscilloscope false positive -->
+      <g transform="translate(234, 28)">
+        <rect x="0" y="0" width="218" height="114" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1.2"/>
+        <text x="10" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#1F2937">T3 · SCOPE DIFF</text>
+        <!-- Two different oscilloscope screens -->
+        <g transform="translate(10, 30)">
+          <!-- Sine wave scope -->
+          <rect x="0" y="0" width="94" height="52" rx="4" fill="#1E293B"/>
+          <line x1="0" y1="26" x2="94" y2="26" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="47" y1="0" x2="47" y2="52" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+          <path d="M6 26 Q20 6, 34 26 T62 26 T90 26" fill="none" stroke="#FBBF24" stroke-width="2.2"/>
+
+          <!-- Square wave scope -->
+          <rect x="104" y="0" width="94" height="52" rx="4" fill="#1E293B"/>
+          <line x1="104" y1="26" x2="198" y2="26" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="151" y1="0" x2="151" y2="52" stroke="#334155" stroke-width="1" stroke-dasharray="3,3"/>
+          <path d="M110 38 V14 H134 V38 H158 V14 H182 V38 H192" fill="none" stroke="#34D399" stroke-width="2.2"/>
+        </g>
+        <!-- Stamp -->
+        <rect x="10" y="88" width="108" height="20" rx="4" fill="#F0FDF4" stroke="#15803D" stroke-width="1.2"/>
+        <text x="64" y="103" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#15803D">REJECTED</text>
+        <text x="208" y="103" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#6B7280">dHash=9</text>
+      </g>
+    </g>
+  </g>
+</svg>

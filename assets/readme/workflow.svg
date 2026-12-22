@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="440" viewBox="0 0 1200 440"
+     role="img" aria-labelledby="title desc">
+  <title id="title">五步确定性流水线与强制看图阻断门禁</title>
+  <desc id="desc">展示 scan_manifest、analyze_text、analyze_images extract、多模态 AI 强制复核 decisions.json 阻断门禁、render_report 与 verify_audit 的完整流程。</desc>
+
+  <!-- Opaque paper canvas -->
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="#FAF8F4" stroke="#D6CFC2" stroke-width="2"/>
+
+  <!-- Registration corner ticks -->
+  <g stroke="#B8B0A0" stroke-width="2" fill="none" stroke-linecap="square">
+    <path d="M22 40 L22 22 L40 22"/>
+    <path d="M1160 22 L1178 22 L1178 40"/>
+    <path d="M22 400 L22 418 L40 418"/>
+    <path d="M1160 418 L1178 418 L1178 400"/>
+  </g>
+
+  <!-- Header -->
+  <text x="56" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#1D4ED8" letter-spacing="1.2">PIPELINE &amp; MANDATORY VISUAL GATE</text>
+  <text x="56" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="800" fill="#111827">五步确定性流水线与强制看图阻断门禁</text>
+
+  <!-- Connectors definition -->
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#4B5563"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#C83E2B"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <!-- ROW 1: Step 1 -> Step 2A / 2B -->
+  <!-- Step 1 -->
+  <g transform="translate(56, 114)">
+    <rect x="0" y="0" width="248" height="136" rx="12" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="26" rx="5" fill="#F3EFE6"/>
+    <text x="49" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#374151">STEP 1</text>
+    <text x="16" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#111827">scan_manifest.py</text>
+    <text x="16" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#4B5563">自适应扫描报告与图目录</text>
+    <text x="16" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#6B7280">可选 YAML · 自动排除申请表</text>
+  </g>
+
+  <!-- Arrows Step 1 -> 2A and 2B -->
+  <path d="M304 166 C332 166, 330 144, 356 144" fill="none" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-ink)"/>
+  <path d="M304 198 C332 198, 330 220, 356 220" fill="none" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- Step 2A: Text -->
+  <g transform="translate(362, 110)">
+    <rect x="0" y="0" width="320" height="66" rx="10" fill="#FFFFFF" stroke="#F2C6BF" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#C83E2B">2A · analyze_text.py</text>
+    <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#374151">13-gram 并集 · TF-IDF 改写参考</text>
+  </g>
+
+  <!-- Step 2B: Image extract -->
+  <g transform="translate(362, 188)">
+    <rect x="0" y="0" width="320" height="66" rx="10" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#1D4ED8">2B · analyze_images extract</text>
+    <text x="16" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#374151">MD5 / pHash / NCC · 生成联系表</text>
+  </g>
+
+  <!-- Arrow 2B -> Step 3 Hard Gate -->
+  <line x1="682" y1="221" x2="736" y2="221" stroke="#C83E2B" stroke-width="2.2" marker-end="url(#arrow-red)"/>
+
+  <!-- Step 3: HARD GATE -->
+  <g transform="translate(744, 110)">
+    <rect x="0" y="0" width="400" height="144" rx="12" fill="#FDF2F0" stroke="#C83E2B" stroke-width="2.2"/>
+    <rect x="6" y="6" width="388" height="132" rx="8" fill="none" stroke="#F2C6BF" stroke-width="1" stroke-dasharray="5,4"/>
+    <rect x="18" y="18" width="186" height="28" rx="5" fill="#C83E2B"/>
+    <text x="111" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF">HARD GATE · EXIT 2</text>
+    <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" fill="#7F1D1D">多模态 AI 逐对看图复核</text>
+    <text x="18" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#991B1B">decisions.json → finalize</text>
+    <text x="18" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" fill="#7F1D1D">任一 Tier2/Tier3/单篇候选 PENDING 即阻断</text>
+  </g>
+
+  <!-- Clean gutter routing from 2A and Step 3 down to Step 4 (zero overlap with title) -->
+  <path d="M682 143 H708 V282 H350 V302" fill="none" stroke="#C83E2B" stroke-width="1.8" stroke-dasharray="5,4" opacity="0.6" marker-end="url(#arrow-ink)"/>
+  <path d="M944 254 V282 H470 V302" fill="none" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- ROW 2: Step 4 -> Step 5 -->
+  <!-- Step 4 -->
+  <g transform="translate(186, 308)">
+    <rect x="0" y="0" width="430" height="96" rx="12" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="1.5"/>
+    <rect x="18" y="14" width="66" height="26" rx="5" fill="#EFF6FF"/>
+    <text x="51" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#1D4ED8">STEP 4</text>
+    <text x="98" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#111827">render_report.py</text>
+    <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#374151">batch 全量汇总 / 脱敏个人反馈单</text>
+    <text x="18" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#4B5563">self-check 合规整改清单 + 复检对比 Δ</text>
+  </g>
+
+  <!-- Arrow Step 4 -> Step 5 -->
+  <line x1="616" y1="356" x2="672" y2="356" stroke="#15803D" stroke-width="2.2" marker-end="url(#arrow-green)"/>
+
+  <!-- Step 5 -->
+  <g transform="translate(680, 308)">
+    <rect x="0" y="0" width="464" height="96" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.8"/>
+    <rect x="18" y="14" width="66" height="26" rx="5" fill="#15803D"/>
+    <text x="51" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF">STEP 5</text>
+    <text x="98" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#14532D">verify_audit.py</text>
+    <rect x="350" y="13" width="96" height="28" rx="5" fill="#FFFFFF" stroke="#15803D" stroke-width="1.2"/>
+    <text x="398" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="800" fill="#15803D">4/4 PASS</text>
+    <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" fill="#166534">完整性 · 数学自洽 · 零排版噪音 · 图文件存在性</text>
+  </g>
+</svg>
